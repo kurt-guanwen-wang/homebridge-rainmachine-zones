@@ -1,3 +1,9 @@
+## [0.2.1](https://github.com/kurt-guanwen-wang/homebridge-rainmachine-zones/compare/v0.2.0...v0.2.1) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dev dependencies ([160a32c](https://github.com/kurt-guanwen-wang/homebridge-rainmachine-zones/commit/160a32ce90ac347d4f741eb84ca63e3f7260b07a))
+
 # [0.2.0](https://github.com/kurt-guanwen-wang/homebridge-rainmachine-zones/compare/v0.1.0...v0.2.0) (2026-10-15)
 
 
